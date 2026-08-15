@@ -17,15 +17,17 @@ function LetterTypewriter() {
   const [displayedLines, setDisplayedLines] = useState([]);
 
   const letterLines = [
-    { text: "Happy birthday, sayang 🤍", style: "greeting" },
+    { text: "Hai Mas, selamat ulang tahun yaa 🤍", style: "greeting" },
     { text: "", style: "spacer" },
-    { text: "Semoga di umur kamu yang sekarang, kamu selalu diberi kesehatan, kebahagiaan, rezeki yang lancar, dan dimudahkan dalam segala urusan.", style: "body" },
+    { text: "Selamat bertambah usia yang ke-20. Semoga di umur yang baru ini Mas selalu diberi kesehatan, umur yang berkah, kebahagiaan, dan kemudahan dalam setiap urusan serta rezeki yang mengalir lancar.", style: "body" },
     { text: "", style: "spacer" },
-    { text: "Makasih ya sudah hadir di hidup aku, sudah selalu berusaha ada, nemenin aku, dan ngasih banyak hal kecil yang ternyata berarti banget buat aku. Aku mungkin belum bisa kasih kamu kado yang besar sekarang, tapi semoga ucapan kecil ini bisa jadi salah satu hal yang bikin kamu senyum hari ini. 🥹🤍", style: "body" },
+    { text: "Di perantauan sana, jangan lupa untuk selalu jaga diri baik-baik ya, Mas. Jaga pola makan, jangan terlalu memaksakan diri kalau lagi capek, dan istirahat yang cukup. Lia di sini selalu mendoakan yang terbaik buat semua hal dan impian yang lagi Mas perjuangkan.", style: "body" },
     { text: "", style: "spacer" },
-    { text: "Semoga kita bisa terus sama-sama, saling jaga, saling support, dan belajar jadi lebih baik satu sama lain.", style: "body" },
+    { text: "Lia cuma mau bilang terima kasih banyak yaa... Makasih sudah selalu ada, selalu nyemangatin Lia di saat Lia lagi capek atau ngerasa berat, dan selalu sabar membersamai Lia.", style: "body" },
     { text: "", style: "spacer" },
-    { text: "Happy birthday, my love. I love you. 🤍", style: "ps" },
+    { text: "Makasih juga karena Mas masih mau berteman dan ada buat Lia sampai hari ini. Kehadiran Mas itu bener-bener berarti banget.", style: "body" },
+    { text: "", style: "spacer" },
+    { text: "Happy 20th Birthday, Mas Fajar. Love you always. 🤍", style: "ps" },
   ];
 
   // Trigger typewriter when scrolled into view
@@ -144,7 +146,7 @@ function LetterTypewriter() {
           }}
         >
           <span>💙</span>
-          <span>13 Agustus</span>
+          <span>Happy 20th Birthday</span>
           <span>💙</span>
         </div>
       </div>
@@ -186,7 +188,7 @@ function LetterTypewriter() {
             }}
           >
             <span style={{ color: '#60a5fa', fontSize: '0.85rem' }}>With all my love,</span><br />
-            <span style={{ fontFamily: 'var(--font-display)', fontSize: '1.2rem', color: '#38bdf8', textShadow: '0 0 10px rgba(56,189,248,0.5)' }}>Revan 🤍</span>
+            <span style={{ fontFamily: 'var(--font-display)', fontSize: '1.2rem', color: '#38bdf8', textShadow: '0 0 10px rgba(56,189,248,0.5)' }}>Lia 🤍</span>
           </div>
         )}
       </div>
@@ -313,7 +315,7 @@ function FarewellSection({ onOpenCake }) {
           fontWeight: '400',
         }}
       >
-        Happy 20th Birthday, Joe setioso 🤍. Semoga di umur 20 ini kamu selalu diberi kesehatan, kebahagiaan, dan kemudahan dalam segala urusan. I am grateful every single day to have you in my life 💗
+        Happy 20th Birthday, Mas Fajar Romadoni 🤍. Di umur yang baru ini, semoga semua langkah Mas dimudahkan, rezekinya lancar, dan selalu dilindungi di mana pun Mas berada. Jaga diri baik-baik di perantauan yaa, semangat selalu! 💗
       </p>
 
       {/* Center Flower Bucket PNG Ornament */}
@@ -448,7 +450,7 @@ function PersonalMessageCard() {
             fontFamily: 'var(--font-body)',
           }}
         >
-          "Aku selalu menghargai setiap effort dan hal kecil yang kamu lakukan buat aku. Dan waktu kamu bilang kata-kataku pernah membuatmu mulai menjaga sholat lagi, jujur aku terharu banget. Semoga kehadiranku selalu membawa hal baik buat kamu. 🤍"
+          "Buat Mas Fajar di perantauan... terima kasih ya untuk semua perhatian, semangat, dan kebaikan yang selalu Mas kasih buat Lia. Jangan pernah merasa berjuang sendirian yaa. Semoga setiap lelah dan langkahnya Mas berbuah manis dan penuh berkah. Sehat selalu di sana, Mas 🤍"
         </p>
       </div>
     </div>
@@ -465,7 +467,7 @@ export default function MainBirthdayPage() {
   const dateRef = useRef(null);
   
   // Typewriter effect state
-  const fullRomanticText = "Scroll pelan-pelan yaa, aku punya sedikit sesuatu buat kamu 🥹🤍";
+  const fullRomanticText = "Scroll pelan-pelan yaa Mas, Lia punya sedikit sesuatu buat Mas Fajar 🥹🤍";
   const [typedText, setTypedText] = useState('');
   const [isTypingDone, setIsTypingDone] = useState(false);
 
@@ -509,7 +511,8 @@ export default function MainBirthdayPage() {
   const vinylRef = useRef(null);
 
   const playlist = [
-    { id: 1, title: 'Give Me Your Forever', artist: 'Zack Tabudlo', duration: '4:04', src: '/Give Me Your Forever_spotdown.org.mp3' },
+    { id: 1, title: 'Cinta Luar Biasa', artist: 'Andmesh Kamaleng', duration: '4:15', src: '/Cinta Luar Biasa_spotdown.org.mp3' },
+    { id: 2, title: 'Shape of My Heart', artist: 'Backstreet Boys', duration: '3:50', src: '/Shape of My Heart_spotdown.org.mp3' },
   ];
 
   // 2. Bouquet Flowers Compliment Messages State
@@ -552,50 +555,50 @@ export default function MainBirthdayPage() {
   const photoGallery = [
     { 
       id: 1, 
-      title: 'My Prettiest Girl 💖', 
-      date: 'Special Moment', 
-      location: 'Our Journey',
-      img: '/joy 1.jpeg',
+      title: 'Mas Fajar ✨', 
+      date: '20th Milestone', 
+      location: 'Our Memories',
+      img: '/fajar 1.jpeg',
       rotation: '-3deg'
     },
     { 
       id: 2, 
-      title: 'Sweetest Smile ✨', 
+      title: 'Semangat di Perantauan 💫', 
       date: 'Special Moment', 
-      location: 'Our Journey',
-      img: '/joy 2.jpeg',
+      location: 'Our Memories',
+      img: '/fajar 2.jpeg',
       rotation: '2.5deg'
     },
     { 
       id: 3, 
       title: 'Precious Memories 🌸', 
       date: 'Special Moment', 
-      location: 'Our Journey',
-      img: '/joy 3.jpeg',
+      location: 'Our Memories',
+      img: '/fajar 3.jpeg',
       rotation: '-2deg'
     },
     { 
       id: 4, 
-      title: 'Favorite Moments 💕', 
-      date: 'Special Moment', 
-      location: 'Our Journey',
-      img: '/joy 4.jpeg',
+      title: 'Senyum Terbaik Mas 🤍', 
+      date: 'Sweet Moments', 
+      location: 'Our Memories',
+      img: '/fajar 4.jpeg',
       rotation: '3deg'
     },
     { 
       id: 5, 
-      title: 'Forever & Always 💫', 
-      date: 'Special Moment', 
-      location: 'Our Journey',
-      img: '/joy 5.jpeg',
+      title: 'Terima Kasih Selalu Ada 💕', 
+      date: 'Special Moments', 
+      location: 'Our Memories',
+      img: '/fajar 5.jpeg',
       rotation: '-1.5deg'
     },
     { 
       id: 6, 
-      title: 'Happy 20th Birthday 🌷', 
-      date: '13 Agustus Special', 
-      location: 'Our Journey',
-      img: '/joy 6.jpeg',
+      title: 'Happy 20th Birthday Mas Fajar 🎂', 
+      date: '20th Birthday', 
+      location: 'Special Day',
+      img: '/fajar 6.jpeg',
       rotation: '2deg'
     },
   ];
@@ -604,7 +607,10 @@ export default function MainBirthdayPage() {
   const jarRef = useRef(null);
   const [selectedNote, setSelectedNote] = useState(null);
   const jarNotes = [
-    "Entah kenapa, setiap kali dengar suara kamu atau ketemu kamu, rasanya capek dan bad mood aku bisa hilang begitu aja. Terima kasih sudah menjadi salah satu alasan aku banyak tersenyum. 💙"
+    "Mas, di perantauan jangan lupa makan tepat waktu dan istirahat yang cukup ya. Jangan terlalu memaksakan diri kalau lagi lelah. Ada Lia yang selalu doain dan dukung Mas dari sini. 💙",
+    "Terima kasih banyak ya Mas, selalu jadi orang yang nyemangatin Lia kalau lagi capek dan masih mau berteman baik sama Lia sampai sekarang. Kehadiran Mas bener-bener berarti. ✨",
+    "Selamat menyambut umur 20 tahun, Mas Fajar! Semoga semua impian, cita-cita, dan perjuangan Mas di perantauan dimudahkan dan membuahkan hasil yang berkah. 🤍",
+    "Semoga hari-hari Mas selalu dipenuhi hal-hal baik, kelancaran rezeki, dan kebahagiaan yang berlimpah. Happy 20th birthday Mas Fajar! 🌸"
   ];
 
   // 5. Final Birthday Cake Modal State
@@ -696,6 +702,7 @@ export default function MainBirthdayPage() {
     setIsPlaying(true);
     setTimeout(() => {
       if (audioRef.current) {
+        audioRef.current.load();
         audioRef.current.play().then(() => setIsPlaying(true)).catch(() => {});
       }
     }, 50);
@@ -940,11 +947,11 @@ export default function MainBirthdayPage() {
           }}
         >
           <span>🤍</span>
-          <span style={{ fontFamily: 'var(--font-body)', fontWeight: '500' }}>Untuk seseorang yang selalu punya tempat spesial di hatiku.</span>
+          <span style={{ fontFamily: 'var(--font-body)', fontWeight: '500' }}>Untuk Mas Fajar yang selalu punya tempat spesial di hati Lia.</span>
           <span>🤍</span>
         </div>
 
-        {/* Title: Happy Birthday, My Love 🤍 Joe Setioso */}
+        {/* Title: Happy Birthday, My Love 🤍 Fajar Romadoni */}
         <div
           style={{
             fontFamily: 'var(--font-display)',
@@ -969,7 +976,7 @@ export default function MainBirthdayPage() {
           <div
             ref={birthdayRef}
             style={{
-              fontSize: '3.1rem',
+              fontSize: '2.9rem',
               fontStyle: 'italic',
               fontWeight: '600',
               background: 'linear-gradient(135deg, #ff9ed8 0%, #ff69b4 50%, #cc1a6e 100%)',
@@ -980,19 +987,19 @@ export default function MainBirthdayPage() {
               letterSpacing: '0.5px',
             }}
           >
-            My Love 🤍
+            Mas Fajar 🤍
           </div>
           <div
             ref={agaaRef}
             style={{
-              fontSize: '3.4rem',
+              fontSize: '3.1rem',
               fontWeight: '600',
               color: '#ffffff',
               letterSpacing: '1px',
               textShadow: '0 0 20px rgba(255, 255, 255, 0.6)',
             }}
           >
-            Joe Setioso
+            Romadoni
           </div>
         </div>
 
@@ -1055,7 +1062,7 @@ export default function MainBirthdayPage() {
             marginBottom: '28px',
           }}
         >
-          HAPPY 20TH BIRTHDAY &nbsp; 13 AGUSTUS 🤍
+          HAPPY 20TH BIRTHDAY &nbsp; FAJAR ROMADONI 🤍
         </div>
 
         {/* Scroll Down Bounce Arrow */}
@@ -1640,7 +1647,7 @@ export default function MainBirthdayPage() {
                 zIndex: 5,
               }}
             >
-              📜 SPECIAL NOTE FOR JOE SETIOSO 💙
+              📜 SPECIAL NOTE FOR FAJAR ROMADONI 💙
             </div>
 
             <p style={{ marginTop: '4px', fontFamily: 'var(--font-body)' }}>
@@ -1775,7 +1782,8 @@ export default function MainBirthdayPage() {
               Happy 20th Birthday!
             </h3>
             <p style={{ fontSize: '0.9rem', color: '#e0f2fe', marginBottom: '20px' }}>
-              The most special Joe setioso 💗
+              Mas Fajar Romadoni 💗<br />
+              <span style={{ fontSize: '0.78rem', color: 'var(--text-muted)' }}>Semoga sukses dan sehat selalu di perantauan ✨</span>
             </p>
 
             <button
